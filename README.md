@@ -1,18 +1,24 @@
+This repository is maintained for the **deprecated version of the TME API only** and is no longer updated with the latest API documentation.
+
+For the current API version (v2), please refer to the official documentation available:
+- via the [**Developer Portal**][developers-website]
+- directly at [**documentation page**][documentation-website]
+
+To ensure you are using the latest endpoints, authentication flow, and integration guidelines, always refer to the official TME API v2 documentation.
+
+[developers-website]: https://developers.tme.eu
+[documentation-website]: https://api-doc.tme.eu
+
 TME-API Guzzle Client
 =====================
 
 This library provides a [Guzzle](https://github.com/guzzle/guzzle) Client which communicates with TME API.
 
-Read more at:
-
-* https://developers.tme.eu/en
-* https://tme.eu/en/
-
-Installation:
+### Installation:
 
     composer require tme/api-client-guzzle
     
-Example usage:
+### Example usage:
 
 ```php
 <?php
